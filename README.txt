@@ -1,0 +1,1 @@
+CONVITE DONY — Extraia o ZIP. Envie o CONTEÚDO da pasta extraída (index.html, style.css, app.js, config.js, favicon.svg e assets) diretamente à raiz do repositório. Não envie a pasta externa. Settings > Pages > Deploy from a branch > main > / (root). Fotos e áudio ficam públicos; confirme autorização para publicação da música. Edite config.js para alterações futuras.
